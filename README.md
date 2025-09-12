@@ -7,7 +7,6 @@ This repository contains an HTTP server implemented from scratch using Linux soc
 To build and run the HTTP server, you will need the following dependencies:
 
 - Go 1.16 or higher
-- A Unix-like operating system (tested on Ubuntu 20.04)
 
 ## Example
 
