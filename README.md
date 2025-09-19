@@ -83,6 +83,3 @@ You can also use `curl` to send HTTP requests from the command line:
 ```bash
 curl -v http://localhost:8080/
 ```
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
